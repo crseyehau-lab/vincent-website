@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vincent Yeh | Personal Website</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <h1>Cristoper Vincent Yeh</h1>
+    <p>Aspiring Web Developer | Student</p>
+    <img src="c:\Users\vyeh4\Downloads\e0145722-43e4-4085-a277-6da02db6341e.jpg" alt="Profile Picture">
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I’m a student passionate about web development and technology. I enjoy creating clean, user-friendly, and responsive websites. I’m always learning new skills and improving my designs to build better digital experiences.</p>
+    <p><strong>Education:</strong> College Student</p>
+    <p><strong>Interests:</strong> Coding, Design, Gaming</p>
+</section>
+
+<section id="projects">
+    <h2>Projects / Portfolio</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Project 1</h3>
+            <p>A simple website showcasing HTML and CSS skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 2</h3>
+            <p>A responsive layout design using media queries.</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 3</h3>
+            <p>A JavaScript-based interactive web app.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Cristoper Vincent Yeh" required>
+        <input type="email" placeholder="vyeh424@gmail.com" required>
+        <input placeholder="09495871141" required></textarea>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <p>Or email me: vincent@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Vincent Yeh | All Rights Reserved</p>
+</footer>
+
+<script>
+function sendMessage(e) {
+    e.preventDefault();
+    alert("Message sent! (Demo only)");
+}
+</script>
+
+</body>
+</html>
